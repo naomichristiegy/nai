@@ -1,0 +1,77 @@
+{
+  "name": "JustusRock",
+  "current_scene": "Starting Soon",
+  "current_program_scene": "Starting Soon",
+  "scene_order": [
+    { "name": "Starting Soon" },
+    { "name": "Live - Fortnite" },
+    { "name": "Be Right Back" },
+    { "name": "Ending" }
+  ],
+  "sources": [
+    {
+      "id": "scene", "versioned_id": "scene", "name": "Starting Soon",
+      "settings": { "id_counter": 2, "items": [
+        { "name": "Starting Soon Text", "source_uuid": "a1f2c3d4-0000-4000-8000-000000000001", "visible": true, "locked": false,
+          "pos": { "x": 960.0, "y": 540.0 }, "scale": { "x": 1.0, "y": 1.0 }, "align": 0, "bounds_type": 0, "bounds_align": 0, "bounds": { "x": 0.0, "y": 0.0 }, "id": 1 },
+        { "name": "Pink Background", "source_uuid": "a1f2c3d4-0000-4000-8000-000000000002", "visible": true, "locked": true,
+          "pos": { "x": 0.0, "y": 0.0 }, "scale": { "x": 1.0, "y": 1.0 }, "align": 5, "bounds_type": 0, "bounds_align": 0, "bounds": { "x": 0.0, "y": 0.0 }, "id": 2 }
+      ] },
+      "uuid": "b1f2c3d4-0000-4000-8000-000000000011"
+    },
+    {
+      "id": "scene", "versioned_id": "scene", "name": "Live - Fortnite",
+      "settings": { "id_counter": 3, "items": [
+        { "name": "Fortnite Game Capture", "source_uuid": "a1f2c3d4-0000-4000-8000-000000000003", "visible": true, "locked": false,
+          "pos": { "x": 0.0, "y": 0.0 }, "scale": { "x": 1.0, "y": 1.0 }, "align": 5, "bounds_type": 2, "bounds_align": 0, "bounds": { "x": 1920.0, "y": 1080.0 }, "id": 1 },
+        { "name": "Mic", "source_uuid": "a1f2c3d4-0000-4000-8000-000000000004", "visible": true, "locked": true,
+          "pos": { "x": 0.0, "y": 0.0 }, "scale": { "x": 1.0, "y": 1.0 }, "align": 5, "bounds_type": 0, "bounds_align": 0, "bounds": { "x": 0.0, "y": 0.0 }, "id": 2 },
+        { "name": "Game Audio", "source_uuid": "a1f2c3d4-0000-4000-8000-000000000005", "visible": true, "locked": true,
+          "pos": { "x": 0.0, "y": 0.0 }, "scale": { "x": 1.0, "y": 1.0 }, "align": 5, "bounds_type": 0, "bounds_align": 0, "bounds": { "x": 0.0, "y": 0.0 }, "id": 3 }
+      ] },
+      "uuid": "b1f2c3d4-0000-4000-8000-000000000012"
+    },
+    {
+      "id": "scene", "versioned_id": "scene", "name": "Be Right Back",
+      "settings": { "id_counter": 2, "items": [
+        { "name": "BRB Text", "source_uuid": "a1f2c3d4-0000-4000-8000-000000000006", "visible": true, "locked": false,
+          "pos": { "x": 960.0, "y": 540.0 }, "scale": { "x": 1.0, "y": 1.0 }, "align": 0, "bounds_type": 0, "bounds_align": 0, "bounds": { "x": 0.0, "y": 0.0 }, "id": 1 },
+        { "name": "Pink Background", "source_uuid": "a1f2c3d4-0000-4000-8000-000000000002", "visible": true, "locked": true,
+          "pos": { "x": 0.0, "y": 0.0 }, "scale": { "x": 1.0, "y": 1.0 }, "align": 5, "bounds_type": 0, "bounds_align": 0, "bounds": { "x": 0.0, "y": 0.0 }, "id": 2 }
+      ] },
+      "uuid": "b1f2c3d4-0000-4000-8000-000000000013"
+    },
+    {
+      "id": "scene", "versioned_id": "scene", "name": "Ending",
+      "settings": { "id_counter": 2, "items": [
+        { "name": "Ending Text", "source_uuid": "a1f2c3d4-0000-4000-8000-000000000007", "visible": true, "locked": false,
+          "pos": { "x": 960.0, "y": 540.0 }, "scale": { "x": 1.0, "y": 1.0 }, "align": 0, "bounds_type": 0, "bounds_align": 0, "bounds": { "x": 0.0, "y": 0.0 }, "id": 1 },
+        { "name": "Pink Background", "source_uuid": "a1f2c3d4-0000-4000-8000-000000000002", "visible": true, "locked": true,
+          "pos": { "x": 0.0, "y": 0.0 }, "scale": { "x": 1.0, "y": 1.0 }, "align": 5, "bounds_type": 0, "bounds_align": 0, "bounds": { "x": 0.0, "y": 0.0 }, "id": 2 }
+      ] },
+      "uuid": "b1f2c3d4-0000-4000-8000-000000000014"
+    },
+    { "id": "text_gdiplus", "versioned_id": "text_gdiplus_v3", "name": "Starting Soon Text", "uuid": "a1f2c3d4-0000-4000-8000-000000000001",
+      "settings": { "text": "JUSTUS ROCK\nstarting soon", "font": { "face": "Segoe UI Black", "size": 120, "style": "Bold" }, "color": 4294967295, "align": "center", "outline": true, "outline_color": 4291707134, "outline_size": 8 } },
+    { "id": "color_source", "versioned_id": "color_source_v3", "name": "Pink Background", "uuid": "a1f2c3d4-0000-4000-8000-000000000002",
+      "settings": { "color": 4294928592, "width": 1920, "height": 1080 } },
+    { "id": "game_capture", "versioned_id": "game_capture", "name": "Fortnite Game Capture", "uuid": "a1f2c3d4-0000-4000-8000-000000000003",
+      "settings": { "capture_mode": "window", "window": "Fortnite  :UnrealWindow:FortniteClient-Win64-Shipping.exe", "priority": 2, "capture_cursor": false, "allow_transparency": false, "limit_framerate": false, "capture_overlays": false, "anti_cheat_hook": true, "hook_rate": 1 } },
+    { "id": "wasapi_input_capture", "versioned_id": "wasapi_input_capture", "name": "Mic", "uuid": "a1f2c3d4-0000-4000-8000-000000000004",
+      "settings": { "device_id": "default" }, "volume": 1.0, "monitoring_type": 0,
+      "filters": [
+        { "id": "noise_suppress_filter", "versioned_id": "noise_suppress_filter_v2", "name": "Noise Suppression", "settings": { "method": "rnnoise" } },
+        { "id": "compressor_filter", "versioned_id": "compressor_filter", "name": "Compressor", "settings": { "ratio": 4.0, "threshold": -18.0, "attack_time": 6, "release_time": 60, "output_gain": 3.0 } },
+        { "id": "limiter_filter", "versioned_id": "limiter_filter", "name": "Limiter", "settings": { "threshold": -3.0, "release_time": 60 } }
+      ] },
+    { "id": "wasapi_output_capture", "versioned_id": "wasapi_output_capture", "name": "Game Audio", "uuid": "a1f2c3d4-0000-4000-8000-000000000005",
+      "settings": { "device_id": "default" }, "volume": 0.6, "monitoring_type": 0 },
+    { "id": "text_gdiplus", "versioned_id": "text_gdiplus_v3", "name": "BRB Text", "uuid": "a1f2c3d4-0000-4000-8000-000000000006",
+      "settings": { "text": "be right back", "font": { "face": "Segoe UI Black", "size": 120, "style": "Bold" }, "color": 4294967295, "align": "center", "outline": true, "outline_color": 4291707134, "outline_size": 8 } },
+    { "id": "text_gdiplus", "versioned_id": "text_gdiplus_v3", "name": "Ending Text", "uuid": "a1f2c3d4-0000-4000-8000-000000000007",
+      "settings": { "text": "thanks for watching\nJUSTUS ROCK", "font": { "face": "Segoe UI Black", "size": 120, "style": "Bold" }, "color": 4294967295, "align": "center", "outline": true, "outline_color": 4291707134, "outline_size": 8 } }
+  ],
+  "transitions": [],
+  "current_transition": "Fade",
+  "transition_duration": 300
+}
