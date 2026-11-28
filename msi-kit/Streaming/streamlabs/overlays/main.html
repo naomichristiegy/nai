@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Main - Shaggy & Justus Rock</title>
+<link rel="stylesheet" href="shared.css">
+<style>
+  .wrap { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; padding-top: 64px; gap: 22px; }
+  .title { font-size: 126px; text-align: center; }
+  .title .amp { font-size: 90px; display: block; line-height: 1.05; }
+  .sub { font-size: 40px; }
+  .count { font-family: var(--font); font-weight: 900; font-size: 104px; letter-spacing: 0.04em; text-shadow: 0 8px 0 var(--pink-deep); }
+  .count small { font-size: 30px; letter-spacing: 0.3em; display: block; text-align: center; color: var(--pink-soft); }
+  .pets { position: absolute; left: 0; right: 0; bottom: 44px; }
+</style>
+</head>
+<body>
+  <div class="bg"></div>
+  <div class="paws" id="paws"></div>
+  <div class="wrap">
+    <div class="sub">Fortnite stream</div>
+    <div class="title">SHAGGY <span class="amp">&amp;</span> JUSTUS ROCK</div>
+    <div class="count" id="count"><span id="clock">05:00</span><small>starting soon</small></div>
+  </div>
+  <div class="pets" id="pets"></div>
+  <script src="pets/pets.js"></script>
+  <script src="shared.js"></script>
+  <script>
+    makePaws(document.getElementById('paws'), 16);
+    renderPets(document.getElementById('pets'), { size: 170 });
+    // Countdown: Browser Source URL ...main.html?min=10 for ten minutes. Hits 00:00 and shows "any second now".
+    var secs = Math.round(parseFloat(param('min', '5')) * 60);
+    var clock = document.getElementById('clock');
+    function tick() {
+      var m = Math.floor(secs / 60), s = secs % 60;
+      clock.textContent = (m < 10 ? '0' : '') + m + ':' + (s < 10 ? '0' : '') + s;
+      if (secs <= 0) { clock.textContent = 'any second now'; clock.style.fontSize = '80px'; return; }
+      secs--; setTimeout(tick, 1000);
+    }
+    tick();
+  </script>
+</body>
+</html>

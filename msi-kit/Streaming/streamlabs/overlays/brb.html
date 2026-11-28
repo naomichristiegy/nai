@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>BRB - Shaggy & Justus Rock</title>
+<link rel="stylesheet" href="shared.css">
+<style>
+  .wrap { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 40px; }
+  .title { font-size: 170px; text-align: center; }
+  .sub { font-size: 34px; }
+  .pets { margin-top: 10px; }
+  .line { font-family: var(--font); font-weight: 900; font-size: 44px; text-transform: uppercase; letter-spacing: 0.15em; color: var(--pink-soft); }
+</style>
+</head>
+<body>
+  <div class="bg"></div>
+  <div class="paws" id="paws"></div>
+  <div class="wrap">
+    <div class="title">be right back</div>
+    <div class="line" id="line">the pets are keeping you company</div>
+    <div class="pets" id="pets"></div>
+    <div class="sub">Shaggy &amp; Justus Rock</div>
+  </div>
+  <script src="pets/pets.js"></script>
+  <script src="shared.js"></script>
+  <script>
+    makePaws(document.getElementById('paws'), 18);
+    renderPets(document.getElementById('pets'), { size: 300 });
+    var lines = ['the pets are keeping you company', 'snack break', 'back in a minute', 'say hi to the pets in chat'];
+    var i = 0, el = document.getElementById('line');
+    setInterval(function () { i = (i + 1) % lines.length; el.textContent = lines[i]; }, 6000);
+  </script>
+</body>
+</html>

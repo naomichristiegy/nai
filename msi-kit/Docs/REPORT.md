@@ -17,3 +17,19 @@ so nothing below was executed on the MSI. The NVIDIA driver has NOT been updated
 - Driver update, every install, Fortnite download, Epic sign-in, OBS stream keys, MSI Center GPU switch.
 
 **Next session (on the MSI):** run README steps 0 to 5, then follow `Streaming/STREAM-SETTINGS.md` section 5.
+
+## Session 2 (2026-11-28, cloud session, MSI still not reachable)
+
+**Asked:** Streamlabs scenes for the "Shaggy & Justus Rock" Fortnite stream (main page, BRB, end, pet transitions), and
+the TikTok LIVE application through Streamlabs with screenshots.
+
+**Done (files under `Streaming/streamlabs/`, tested in the cloud container with placeholder pets):**
+- Four overlay pages (Main with countdown, Live top-left pill + pet badge, Be Right Back, Ending), pink brand, pets loaded from `overlays/pets/pets.js`.
+- Pet stinger transition: `stinger/make-stinger.ps1` (ffmpeg, VP9 with alpha, 1.5 s, transition point 750 ms). A placeholder `stinger.webm` is committed.
+- `ShaggyJustusRock.json` scene collection + `install-streamlabs-scenes.ps1`; `02-install-streaming.cmd` now also installs Streamlabs Desktop.
+- `screenshot.ps1` for the application screenshots. `README-STREAMLABS.md` has the TikTok LIVE application steps.
+
+**Not done, needs the MSI or the account owner:**
+- Real pet photos (placeholders are in `overlays/pets/`), running the installer, importing into Streamlabs, hotkeys.
+- The TikTok LIVE application itself: it is submitted inside Streamlabs Desktop, signed in to the TikTok account, on the laptop.
+  TikTok requires LIVE hosts to be 18+, so the applying account must be an adult's.

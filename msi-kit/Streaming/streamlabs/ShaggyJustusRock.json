@@ -1,0 +1,70 @@
+{
+  "name": "ShaggyJustusRock",
+  "current_scene": "Main",
+  "current_program_scene": "Main",
+  "scene_order": [
+    { "name": "Main" },
+    { "name": "Live - Fortnite" },
+    { "name": "Be Right Back" },
+    { "name": "Ending" }
+  ],
+  "sources": [
+    { "id": "scene", "versioned_id": "scene", "name": "Main", "uuid": "c2a1b3d4-0000-4000-8000-000000000101",
+      "settings": { "id_counter": 1, "items": [
+        { "name": "Main Page", "source_uuid": "c2a1b3d4-0000-4000-8000-000000000001", "visible": true, "locked": true,
+          "pos": { "x": 0.0, "y": 0.0 }, "scale": { "x": 1.0, "y": 1.0 }, "align": 5, "bounds_type": 0, "bounds_align": 0, "bounds": { "x": 0.0, "y": 0.0 }, "id": 1 }
+      ] } },
+    { "id": "scene", "versioned_id": "scene", "name": "Live - Fortnite", "uuid": "c2a1b3d4-0000-4000-8000-000000000102",
+      "settings": { "id_counter": 5, "items": [
+        { "name": "Live Overlay", "source_uuid": "c2a1b3d4-0000-4000-8000-000000000004", "visible": true, "locked": true,
+          "pos": { "x": 0.0, "y": 0.0 }, "scale": { "x": 1.0, "y": 1.0 }, "align": 5, "bounds_type": 0, "bounds_align": 0, "bounds": { "x": 0.0, "y": 0.0 }, "id": 1 },
+        { "name": "Webcam", "source_uuid": "c2a1b3d4-0000-4000-8000-000000000008", "visible": false, "locked": false,
+          "pos": { "x": 1536.0, "y": 756.0 }, "scale": { "x": 1.0, "y": 1.0 }, "align": 5, "bounds_type": 2, "bounds_align": 0, "bounds": { "x": 360.0, "y": 203.0 }, "id": 2 },
+        { "name": "Fortnite Game Capture", "source_uuid": "c2a1b3d4-0000-4000-8000-000000000005", "visible": true, "locked": false,
+          "pos": { "x": 0.0, "y": 0.0 }, "scale": { "x": 1.0, "y": 1.0 }, "align": 5, "bounds_type": 2, "bounds_align": 0, "bounds": { "x": 1920.0, "y": 1080.0 }, "id": 3 },
+        { "name": "Mic", "source_uuid": "c2a1b3d4-0000-4000-8000-000000000006", "visible": true, "locked": true,
+          "pos": { "x": 0.0, "y": 0.0 }, "scale": { "x": 1.0, "y": 1.0 }, "align": 5, "bounds_type": 0, "bounds_align": 0, "bounds": { "x": 0.0, "y": 0.0 }, "id": 4 },
+        { "name": "Game Audio", "source_uuid": "c2a1b3d4-0000-4000-8000-000000000007", "visible": true, "locked": true,
+          "pos": { "x": 0.0, "y": 0.0 }, "scale": { "x": 1.0, "y": 1.0 }, "align": 5, "bounds_type": 0, "bounds_align": 0, "bounds": { "x": 0.0, "y": 0.0 }, "id": 5 }
+      ] } },
+    { "id": "scene", "versioned_id": "scene", "name": "Be Right Back", "uuid": "c2a1b3d4-0000-4000-8000-000000000103",
+      "settings": { "id_counter": 1, "items": [
+        { "name": "BRB Page", "source_uuid": "c2a1b3d4-0000-4000-8000-000000000002", "visible": true, "locked": true,
+          "pos": { "x": 0.0, "y": 0.0 }, "scale": { "x": 1.0, "y": 1.0 }, "align": 5, "bounds_type": 0, "bounds_align": 0, "bounds": { "x": 0.0, "y": 0.0 }, "id": 1 }
+      ] } },
+    { "id": "scene", "versioned_id": "scene", "name": "Ending", "uuid": "c2a1b3d4-0000-4000-8000-000000000104",
+      "settings": { "id_counter": 1, "items": [
+        { "name": "End Page", "source_uuid": "c2a1b3d4-0000-4000-8000-000000000003", "visible": true, "locked": true,
+          "pos": { "x": 0.0, "y": 0.0 }, "scale": { "x": 1.0, "y": 1.0 }, "align": 5, "bounds_type": 0, "bounds_align": 0, "bounds": { "x": 0.0, "y": 0.0 }, "id": 1 }
+      ] } },
+
+    { "id": "browser_source", "versioned_id": "browser_source", "name": "Main Page", "uuid": "c2a1b3d4-0000-4000-8000-000000000001",
+      "settings": { "is_local_file": true, "local_file": "__OVERLAYS__/overlays/main.html?min=5", "width": 1920, "height": 1080, "fps_custom": true, "fps": 60, "shutdown": true, "restart_when_active": true, "reroute_audio": false } },
+    { "id": "browser_source", "versioned_id": "browser_source", "name": "BRB Page", "uuid": "c2a1b3d4-0000-4000-8000-000000000002",
+      "settings": { "is_local_file": true, "local_file": "__OVERLAYS__/overlays/brb.html", "width": 1920, "height": 1080, "fps_custom": true, "fps": 60, "shutdown": true, "restart_when_active": true, "reroute_audio": false } },
+    { "id": "browser_source", "versioned_id": "browser_source", "name": "End Page", "uuid": "c2a1b3d4-0000-4000-8000-000000000003",
+      "settings": { "is_local_file": true, "local_file": "__OVERLAYS__/overlays/end.html", "width": 1920, "height": 1080, "fps_custom": true, "fps": 60, "shutdown": true, "restart_when_active": true, "reroute_audio": false } },
+    { "id": "browser_source", "versioned_id": "browser_source", "name": "Live Overlay", "uuid": "c2a1b3d4-0000-4000-8000-000000000004",
+      "settings": { "is_local_file": true, "local_file": "__OVERLAYS__/overlays/live.html", "width": 1920, "height": 1080, "fps_custom": true, "fps": 30, "shutdown": false, "restart_when_active": false, "reroute_audio": false } },
+
+    { "id": "game_capture", "versioned_id": "game_capture", "name": "Fortnite Game Capture", "uuid": "c2a1b3d4-0000-4000-8000-000000000005",
+      "settings": { "capture_mode": "window", "window": "Fortnite  :UnrealWindow:FortniteClient-Win64-Shipping.exe", "priority": 2, "capture_cursor": false, "allow_transparency": false, "limit_framerate": false, "capture_overlays": false, "anti_cheat_hook": true, "hook_rate": 1 } },
+    { "id": "wasapi_input_capture", "versioned_id": "wasapi_input_capture", "name": "Mic", "uuid": "c2a1b3d4-0000-4000-8000-000000000006",
+      "settings": { "device_id": "default" }, "volume": 1.0, "monitoring_type": 0,
+      "filters": [
+        { "id": "noise_suppress_filter", "versioned_id": "noise_suppress_filter_v2", "name": "Noise Suppression", "settings": { "method": "rnnoise" } },
+        { "id": "compressor_filter", "versioned_id": "compressor_filter", "name": "Compressor", "settings": { "ratio": 4.0, "threshold": -18.0, "attack_time": 6, "release_time": 60, "output_gain": 3.0 } },
+        { "id": "limiter_filter", "versioned_id": "limiter_filter", "name": "Limiter", "settings": { "threshold": -3.0, "release_time": 60 } }
+      ] },
+    { "id": "wasapi_output_capture", "versioned_id": "wasapi_output_capture", "name": "Game Audio", "uuid": "c2a1b3d4-0000-4000-8000-000000000007",
+      "settings": { "device_id": "default" }, "volume": 0.6, "monitoring_type": 0 },
+    { "id": "dshow_input", "versioned_id": "dshow_input", "name": "Webcam", "uuid": "c2a1b3d4-0000-4000-8000-000000000008",
+      "settings": { "video_device_id": "", "active": false, "res_type": 0 } }
+  ],
+  "transitions": [
+    { "id": "obs_stinger_transition", "versioned_id": "obs_stinger_transition", "name": "Pets Stinger",
+      "settings": { "path": "__OVERLAYS__/stinger/stinger.webm", "transition_point_type": 0, "transition_point": 750, "audio_monitoring": 0, "audio_fade_style": 0, "track_matte_enabled": false } }
+  ],
+  "current_transition": "Pets Stinger",
+  "transition_duration": 1500
+}

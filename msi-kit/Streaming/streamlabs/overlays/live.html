@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Live overlay - Shaggy & Justus Rock</title>
+<link rel="stylesheet" href="shared.css">
+<style>
+  /* Transparent overlay on top of Fortnite. Stays out of the HUD: Fortnite uses the top-right (map),
+     bottom-left (health) and bottom-right (inventory). We use the top-left strip only. */
+  .pill { position: absolute; top: 22px; left: 24px; }
+  .badge {
+    position: absolute; top: 108px; left: 24px; display: flex; align-items: center; gap: 14px;
+    background: rgba(26,7,18,0.72); border: 4px solid var(--pink); border-radius: 999px; padding: 8px 22px 8px 8px;
+    opacity: 0; transition: opacity 0.6s;
+  }
+  .badge.show { opacity: 1; }
+  .badge img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; border: 3px solid var(--white); background: var(--pink-soft); }
+  .badge .t { font-family: var(--font); font-weight: 900; font-size: 24px; text-transform: uppercase; letter-spacing: 0.08em; }
+  .badge .t span { color: var(--pink-soft); display: block; font-size: 16px; letter-spacing: 0.25em; }
+</style>
+</head>
+<body>
+  <div class="pill"><div class="dot"></div><div class="name">Shaggy &amp; Justus Rock</div><div class="game">Fortnite</div></div>
+  <div class="badge" id="badge"><img id="bimg" alt=""><div class="t"><span>pet of the moment</span><b id="bname"></b></div></div>
+  <script src="pets/pets.js"></script>
+  <script src="shared.js"></script>
+  <script>
+    // Pet badge: shows one pet for 20 s every 2 min so it never sits on the screen for long.
+    var pets = window.PETS || [], i = 0, badge = document.getElementById('badge');
+    var img = document.getElementById('bimg'), nm = document.getElementById('bname');
+    img.onerror = function () { badge.classList.remove('show'); };
+    function showPet() {
+      if (!pets.length) return;
+      var p = pets[i % pets.length]; i++;
+      img.src = 'pets/' + p.file; nm.textContent = p.name || '';
+      badge.classList.add('show');
+      setTimeout(function () { badge.classList.remove('show'); }, 20000);
+    }
+    setTimeout(showPet, 15000);
+    setInterval(showPet, 120000);
+  </script>
+</body>
+</html>
