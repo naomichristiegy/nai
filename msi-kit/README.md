@@ -11,11 +11,13 @@ here has been run yet. Run the numbered steps in order; each one is a double-cli
 | 0 | Laptop and screen never sleep, lid close ignored on AC | `scripts\00-never-sleep.cmd` (double-click, no admin) |
 | 1 | Let Claude drive the laptop from your phone | Claude Desktop app > Settings > Claude Code > Remote Control > add the folder; or `claude remote-control` in a terminal in the folder |
 | 2 | **Update the NVIDIA driver** (NVIDIA App + Game Ready driver) and Windows driver updates | `scripts\01-nvidia-driver.cmd` (right-click, Run as administrator), then NVIDIA App > Drivers > Download > Express. Reboot. |
-| 3 | OBS Studio, Epic Games Launcher, MSI Center, Justus Rock OBS profile | `scripts\02-install-streaming.cmd` (right-click, Run as administrator) |
+| 3 | OBS Studio, Streamlabs Desktop, Epic Games Launcher, MSI Center, Justus Rock OBS profile, Shaggy & Justus Rock Streamlabs scenes | `scripts\02-install-streaming.cmd` (right-click, Run as administrator) |
 | 4 | Fortnite | Epic Games Launcher > sign in (country: United States) > Store > Fortnite > Install |
 | 5 | Readiness check (GPU, driver age, power, network, Game Mode, OBS, Fortnite) | `scripts\03-stream-check.ps1` (right-click, Run with PowerShell) |
 | 6 | Encoder, bitrate, audio, multistream, go-live checklist | `Streaming\STREAM-SETTINGS.md` |
-| 7 | TikTok LIVE from Streamlabs by TikTok login, no stream key | `scripts\04-install-streamlabs.cmd` (Run as administrator), then `Streaming\TIKTOK-STREAMLABS.md` |
+| 7 | Streamlabs scenes (Main, Live, BRB, Ending), pet photos, pet stinger, TikTok LIVE application | `Streaming\streamlabs\README-STREAMLABS.md` |
+| 8 | TikTok LIVE from Streamlabs by TikTok login, no stream key | `scripts\04-install-streamlabs.cmd` (Run as administrator), then `Streaming\TIKTOK-STREAMLABS.md` |
+| 9 | Clips from the recording for TikTok, Shorts, Reels, YouTube | `Streaming\CLIPS.md`, `Streaming\clips\make-clip.ps1` |
 
 ## What the NVIDIA step does
 
@@ -43,6 +45,15 @@ msi-kit/
   Streaming/obs-profile/JustusRock.json  scenes: Starting Soon, Live - Fortnite, Be Right Back, Ending
   Streaming/STREAM-SETTINGS.md       Fortnite + OBS settings per platform, audio, checklist, safety
   Streaming/TIKTOK-STREAMLABS.md     TikTok LIVE permission through Streamlabs, apply steps, key fallback
+  Streaming/CLIPS.md                 recording, replay buffer, Highlighter, posting checklist
+  Streaming/clips/make-clip.ps1      cuts a clip into landscape + vertical MP4s with ffmpeg
+  Streaming/streamlabs/              Streamlabs Desktop kit for "Shaggy & Justus Rock"
+    README-STREAMLABS.md             install, scene setup, TikTok LIVE application, safety
+    ShaggyJustusRock.json            scene collection (Main, Live - Fortnite, Be Right Back, Ending, Pets Stinger)
+    install-streamlabs-scenes.ps1    copies overlays to %LOCALAPPDATA%\JustusRock and registers the collection
+    overlays/*.html                  pink pages with the pets; overlays/pets/ holds the photos + pets.js
+    stinger/make-stinger.ps1         builds stinger.webm (pink wipe, pets pop in) with ffmpeg
+    screenshot.ps1                   full-screen screenshot for the TikTok application
   Docs/REPORT.md                     session log
 ```
 

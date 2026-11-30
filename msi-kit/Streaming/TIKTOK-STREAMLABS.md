@@ -10,18 +10,20 @@ working until TikTok says yes.
 | Rule | Detail |
 |------|--------|
 | Age | The TikTok account that logs in must belong to someone **18 or older**. TikTok LIVE is 18+ for the host, full stop. For the Justus Rock channel that means a grown-up's account is the one that streams; a grown-up is on the stream dashboard anyway (see `STREAM-SETTINGS.md` section 6). |
-| Followers | The usual bar is **1,000 followers** on that TikTok account. TikTok sometimes waives it for creators with an active channel elsewhere (Twitch, YouTube, Kick) when they apply through the form below. |
+| Followers | No published minimum for the Streamlabs login route. The **1,000 followers** rule people quote is for the stream-key (LIVE Studio) route. An active channel elsewhere (Twitch, YouTube, Kick) helps the application. |
 | Content | Since July 2025 TikTok asks third-party-software streamers (Streamlabs, OBS, Restream) to keep **at least 50% gaming content**. Fortnite is gaming, so the Justus Rock channel is fine as long as it stays mostly gameplay. |
 | Country | United States, like every other Justus Rock account. Don't apply from a VPN. |
 | Good standing | No recent Community Guidelines strikes on the account. |
 
 Approval normally takes a few days to a couple of weeks and arrives as a TikTok notification plus the
-"Go Live" button lighting up in Streamlabs. Rejections can be re-applied after 30 days, so apply early.
+"Go Live" button lighting up in Streamlabs. A refusal says when you can reapply (about two weeks), so apply early.
+
+Scenes, overlays and the application screenshots live in `streamlabs/README-STREAMLABS.md`; this file is only about the permission.
 
 ## 1. Install Streamlabs Desktop
 
-`scripts\04-install-streamlabs.cmd` (right-click, Run as administrator). It installs Streamlabs Desktop
-through winget and falls back to the download page. Streamlabs sits next to OBS; the OBS `JustusRock`
+`scripts\02-install-streaming.cmd` already installs Streamlabs Desktop with everything else. If only Streamlabs is
+missing, `scripts\04-install-streamlabs.cmd` (right-click, Run as administrator) installs just that and falls back to the download page. Streamlabs sits next to OBS; the OBS `JustusRock`
 profile is still the fallback if Streamlabs misbehaves.
 
 ## 2. Log in with TikTok and apply (one time)
