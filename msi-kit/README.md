@@ -15,6 +15,7 @@ here has been run yet. Run the numbered steps in order; each one is a double-cli
 | 4 | Fortnite | Epic Games Launcher > sign in (country: United States) > Store > Fortnite > Install |
 | 5 | Readiness check (GPU, driver age, power, network, Game Mode, OBS, Fortnite) | `scripts\03-stream-check.ps1` (right-click, Run with PowerShell) |
 | 6 | Encoder, bitrate, audio, multistream, go-live checklist | `Streaming\STREAM-SETTINGS.md` |
+| 7 | TikTok LIVE from Streamlabs by TikTok login, no stream key | `scripts\04-install-streamlabs.cmd` (Run as administrator), then `Streaming\TIKTOK-STREAMLABS.md` |
 
 ## What the NVIDIA step does
 
@@ -36,10 +37,12 @@ msi-kit/
   scripts/01-nvidia-driver.cmd       NVIDIA App + driver, Windows driver updates
   scripts/02-install-streaming.cmd   OBS, Epic Games Launcher, MSI Center, OBS profile
   scripts/03-stream-check.ps1        PASS/FIX readiness report
+  scripts/04-install-streamlabs.cmd  Streamlabs Desktop (native TikTok LIVE login)
   Streaming/install-obs-profile.ps1  copies the profile + scenes into %APPDATA%\obs-studio
   Streaming/obs-profile/basic.ini    OBS profile: 1080p60, NVENC, advanced output, local recording
   Streaming/obs-profile/JustusRock.json  scenes: Starting Soon, Live - Fortnite, Be Right Back, Ending
   Streaming/STREAM-SETTINGS.md       Fortnite + OBS settings per platform, audio, checklist, safety
+  Streaming/TIKTOK-STREAMLABS.md     TikTok LIVE permission through Streamlabs, apply steps, key fallback
   Docs/REPORT.md                     session log
 ```
 

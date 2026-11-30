@@ -44,8 +44,9 @@ OBS streams to **one** destination natively. For Justus Rock on several platform
 1. **Aitum Multistream** (free OBS plugin, encodes once per destination on NVENC; fine for 2 destinations on a laptop).
 2. **Restream.io** or **Streamlabs Multistream** (cloud relay, one upload from the laptop, they fan out; the free tiers add a watermark or limit platforms).
 
-Platform rules to know: TikTok LIVE needs 1,000 followers before the key is issued and prefers portrait,
+Platform rules to know: TikTok LIVE needs an 18+ host account and usually 1,000 followers, and prefers portrait,
 so set up a second 1080x1920 **canvas** (OBS Vertical Canvas plugin by Aitum) if TikTok matters.
+To stream to TikTok by **logging in** instead of pasting a key, use Streamlabs Desktop: `TIKTOK-STREAMLABS.md`.
 YouTube and Twitch are fine with the 16:9 canvas as-is.
 
 ## 4. Audio
