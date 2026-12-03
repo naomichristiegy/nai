@@ -75,3 +75,16 @@ profile is still the fallback if Streamlabs misbehaves.
 - The account is set to a country other than United States: fix it in TikTok > Settings before applying.
 - Streamlabs is an old build: Help > Check for updates. The TikTok integration shipped in April 2024; anything older has no TikTok option at all.
 - Still nothing: log out of Streamlabs, log back in choosing TikTok as the **primary** platform (not a connected secondary), and look again.
+
+## 6. Reconnect or refresh the TikTok login
+
+Use this when Streamlabs says TikTok is disconnected, shows an expired-token error, or the Go Live button
+stays greyed out after TikTok approved the account.
+
+1. Streamlabs Desktop > Settings > Stream > TikTok row > **Disconnect** (or **Unlink**). If TikTok is not listed, skip to step 3.
+2. Same screen > **Connect** next to TikTok. Sign in with the grown-up's TikTok account and tap **Authorize**.
+3. If TikTok is the primary login and the refresh does not take: profile icon (top left) > **Log Out**, then on the
+   welcome screen pick **Log in** and choose **TikTok** as the platform.
+4. Read the TikTok row again: **Go Live ready** means the refresh worked; **Apply for TikTok LIVE Permission** means
+   TikTok has not approved yet (section 2 and section 4 apply); still stale means Help > **Check for updates**, then repeat step 2.
+5. Disconnecting never cancels a pending TikTok application; the application is tied to the TikTok account, not to Streamlabs.
